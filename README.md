@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `reveal` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # reveal
 
 **Hidden bidi / invisible control characters detected — a Trojan Source attack proven caught both ways in CI.**
